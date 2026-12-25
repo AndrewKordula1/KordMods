@@ -1,0 +1,16 @@
+[package]
+name = "kordmods"
+version = "0.2.0"
+edition = "2021"
+description = "A Modrinth mod and shaderpack manager for Minecraft"
+license = "GPL-3.0-or-later"
+
+[dependencies]
+gtk4 = { version = "0.9", features = ["v4_12"] }
+libadwaita = { version = "0.7", features = ["v1_5"] }
+serde_json = "1"
+ureq = { version = "2", default-features = false, features = ["tls", "gzip"] }
+sha1 = "0.10"
+
+[profile.release]
+opt-level = 3

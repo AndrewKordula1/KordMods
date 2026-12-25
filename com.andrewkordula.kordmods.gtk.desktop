@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=KordMods
+Comment=A Modrinth mod manager for Minecraft
+Exec=kordmods
+Icon=kordmods
+Terminal=false
+Categories=Game;Utility;
+Keywords=minecraft;mods;modrinth;fabric;
+StartupWMClass=com.andrewkordula.kordmods.gtk
