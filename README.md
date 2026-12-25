@@ -8,6 +8,8 @@ from filenames, so each mod and shaderpack shows its real name, icon,
 current version, and whether a build exists for the Minecraft version
 and loader you are targeting.
 
+![KordMods showing the installed mods list](screenshot.png)
+
 - See at a glance which mods and shaderpacks can update and which are
   blocking a switch
 - Update one, all of them, or "Switch When Ready" — everything, but
